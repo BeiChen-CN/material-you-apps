@@ -1,0 +1,98 @@
+[
+  {
+    "id": "oem",
+    "name": "OEM 与系统应用",
+    "nameEn": "OEM & System Apps",
+    "count": 28,
+    "icon": "📱",
+    "description": "Google 官方、Nothing、Moto 等 OEM 系统应用"
+  },
+  {
+    "id": "social",
+    "name": "社交与通讯",
+    "nameEn": "Social & Communication",
+    "count": 158,
+    "icon": "💬",
+    "description": "社交网络、即时通讯、论坛客户端"
+  },
+  {
+    "id": "personalization",
+    "name": "个性化与主题",
+    "nameEn": "Personalization",
+    "count": 182,
+    "icon": "🎨",
+    "description": "启动器、图标包、壁纸、小部件、键盘"
+  },
+  {
+    "id": "media",
+    "name": "媒体与娱乐",
+    "nameEn": "Media & Entertainment",
+    "count": 226,
+    "icon": "🎵",
+    "description": "音乐播放器、视频播放器、图库、播客"
+  },
+  {
+    "id": "productivity",
+    "name": "效率、阅读与创作",
+    "nameEn": "Productivity & Reading",
+    "count": 223,
+    "icon": "📝",
+    "description": "笔记、日历、计算器、阅读器、漫画阅读器"
+  },
+  {
+    "id": "tools",
+    "name": "系统工具与实用工具",
+    "nameEn": "System & Utility Tools",
+    "count": 323,
+    "icon": "🔧",
+    "description": "文件管理器、Root 工具、ADB 工具、系统监控"
+  },
+  {
+    "id": "network",
+    "name": "网络与连接",
+    "nameEn": "Network & Connectivity",
+    "count": 86,
+    "icon": "🌐",
+    "description": "浏览器、VPN、下载管理器、种子客户端"
+  },
+  {
+    "id": "developer",
+    "name": "开发者与高级用户",
+    "nameEn": "Developer & Power User",
+    "count": 80,
+    "icon": "💻",
+    "description": "IDE、AI 助手、Material 组件库、开发工具"
+  },
+  {
+    "id": "lifestyle",
+    "name": "生活、健康与财务",
+    "nameEn": "Lifestyle & Finance",
+    "count": 171,
+    "icon": "🏠",
+    "description": "天气、记账、健身、饮食追踪、加密货币"
+  },
+  {
+    "id": "security",
+    "name": "安全与隐私",
+    "nameEn": "Security & Privacy",
+    "count": 159,
+    "icon": "🔒",
+    "description": "密码管理器、2FA、广告拦截、隐私工具"
+  },
+  {
+    "id": "gaming",
+    "name": "游戏与模拟器",
+    "nameEn": "Gaming & Emulators",
+    "count": 72,
+    "icon": "🎮",
+    "description": "棋盘游戏、游戏模拟器"
+  },
+  {
+    "id": "uncategorized",
+    "name": "未分类",
+    "nameEn": "Uncategorized",
+    "count": 12,
+    "icon": "📦",
+    "description": "其他列表索引和频道"
+  }
+]

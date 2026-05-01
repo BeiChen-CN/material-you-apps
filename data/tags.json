@@ -1,0 +1,135 @@
+[
+  {
+    "id": "foss",
+    "name": "FOSS",
+    "description": "自由开源软件",
+    "category": "source",
+    "count": 1043
+  },
+  {
+    "id": "mdy",
+    "name": "MDY",
+    "description": "Material Design You 适配",
+    "category": "design",
+    "count": 822
+  },
+  {
+    "id": "full",
+    "name": "Full",
+    "description": "完整适配 Material You 设计规范",
+    "category": "design",
+    "count": 651
+  },
+  {
+    "id": "md",
+    "name": "MD",
+    "description": "Material Design 基础适配",
+    "category": "design",
+    "count": 287
+  },
+  {
+    "id": "md-",
+    "name": "MD-",
+    "description": "部分 Material Design 适配",
+    "category": "design",
+    "count": 210
+  },
+  {
+    "id": "multi",
+    "name": "Multi",
+    "description": "支持多语言或多平台",
+    "category": "other",
+    "count": 197
+  },
+  {
+    "id": "monet",
+    "name": "Monet",
+    "description": "支持 Monet 动态取色引擎 (Android 12+)",
+    "category": "design",
+    "count": 179
+  },
+  {
+    "id": "-",
+    "name": "🪦",
+    "description": "停止维护或长期停更",
+    "category": "status",
+    "count": 148
+  },
+  {
+    "id": "-",
+    "name": "💴",
+    "description": "订阅/含付费功能",
+    "category": "status",
+    "count": 133
+  },
+  {
+    "id": "my",
+    "name": "MY",
+    "description": "Material You 完整支持",
+    "category": "design",
+    "count": 81
+  },
+  {
+    "id": "md3e",
+    "name": "MD3E",
+    "description": "Material 3 Expressive 适配（最新规范）",
+    "category": "design",
+    "count": 76
+  },
+  {
+    "id": "fork",
+    "name": "FORK",
+    "description": "分叉版本",
+    "category": "source",
+    "count": 38
+  },
+  {
+    "id": "-",
+    "name": "🐾",
+    "description": "原列表作者个人使用标记",
+    "category": "other",
+    "count": 35
+  },
+  {
+    "id": "-",
+    "name": "💰",
+    "description": "付费应用",
+    "category": "status",
+    "count": 30
+  },
+  {
+    "id": "todo",
+    "name": "TODO",
+    "description": "有线索但未正式发布",
+    "category": "status",
+    "count": 24
+  },
+  {
+    "id": "-",
+    "name": "👻",
+    "description": "项目已废弃",
+    "category": "status",
+    "count": 18
+  },
+  {
+    "id": "mod",
+    "name": "MOD",
+    "description": "第三方修改版",
+    "category": "source",
+    "count": 18
+  },
+  {
+    "id": "port",
+    "name": "PORT",
+    "description": "移植版",
+    "category": "source",
+    "count": 11
+  },
+  {
+    "id": "-foss",
+    "name": "-FOSS",
+    "description": "",
+    "category": "other",
+    "count": 1
+  }
+]

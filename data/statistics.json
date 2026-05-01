@@ -1,0 +1,251 @@
+{
+  "totalApps": 1720,
+  "totalCategories": 12,
+  "totalTags": 19,
+  "openSourceApps": 1083,
+  "paidApps": 151,
+  "maintainedApps": 1558,
+  "categoryDistribution": [
+    {
+      "name": "OEM 与系统应用",
+      "count": 28
+    },
+    {
+      "name": "社交与通讯",
+      "count": 158
+    },
+    {
+      "name": "个性化与主题",
+      "count": 182
+    },
+    {
+      "name": "媒体与娱乐",
+      "count": 226
+    },
+    {
+      "name": "效率、阅读与创作",
+      "count": 223
+    },
+    {
+      "name": "系统工具与实用工具",
+      "count": 323
+    },
+    {
+      "name": "网络与连接",
+      "count": 86
+    },
+    {
+      "name": "开发者与高级用户",
+      "count": 80
+    },
+    {
+      "name": "生活、健康与财务",
+      "count": 171
+    },
+    {
+      "name": "安全与隐私",
+      "count": 159
+    },
+    {
+      "name": "游戏与模拟器",
+      "count": 72
+    },
+    {
+      "name": "未分类",
+      "count": 12
+    }
+  ],
+  "designDistribution": [
+    {
+      "name": "Monet",
+      "count": 81
+    },
+    {
+      "name": "Full",
+      "count": 643
+    },
+    {
+      "name": "MD",
+      "count": 343
+    },
+    {
+      "name": "MY",
+      "count": 577
+    },
+    {
+      "name": "MD3E",
+      "count": 76
+    }
+  ],
+  "sourceDistribution": [
+    {
+      "name": "other",
+      "count": 202
+    },
+    {
+      "name": "play-store",
+      "count": 498
+    },
+    {
+      "name": "gitlab",
+      "count": 27
+    },
+    {
+      "name": "github",
+      "count": 991
+    },
+    {
+      "name": "fdroid",
+      "count": 2
+    }
+  ],
+  "oemDistribution": [
+    {
+      "name": "AOSP",
+      "count": 13
+    },
+    {
+      "name": "Google",
+      "count": 14
+    },
+    {
+      "name": "Nothing",
+      "count": 1
+    }
+  ],
+  "topTags": [
+    {
+      "id": "foss",
+      "name": "FOSS",
+      "description": "自由开源软件",
+      "category": "source",
+      "count": 1043
+    },
+    {
+      "id": "mdy",
+      "name": "MDY",
+      "description": "Material Design You 适配",
+      "category": "design",
+      "count": 822
+    },
+    {
+      "id": "full",
+      "name": "Full",
+      "description": "完整适配 Material You 设计规范",
+      "category": "design",
+      "count": 651
+    },
+    {
+      "id": "md",
+      "name": "MD",
+      "description": "Material Design 基础适配",
+      "category": "design",
+      "count": 287
+    },
+    {
+      "id": "md-",
+      "name": "MD-",
+      "description": "部分 Material Design 适配",
+      "category": "design",
+      "count": 210
+    },
+    {
+      "id": "multi",
+      "name": "Multi",
+      "description": "支持多语言或多平台",
+      "category": "other",
+      "count": 197
+    },
+    {
+      "id": "monet",
+      "name": "Monet",
+      "description": "支持 Monet 动态取色引擎 (Android 12+)",
+      "category": "design",
+      "count": 179
+    },
+    {
+      "id": "-",
+      "name": "🪦",
+      "description": "停止维护或长期停更",
+      "category": "status",
+      "count": 148
+    },
+    {
+      "id": "-",
+      "name": "💴",
+      "description": "订阅/含付费功能",
+      "category": "status",
+      "count": 133
+    },
+    {
+      "id": "my",
+      "name": "MY",
+      "description": "Material You 完整支持",
+      "category": "design",
+      "count": 81
+    },
+    {
+      "id": "md3e",
+      "name": "MD3E",
+      "description": "Material 3 Expressive 适配（最新规范）",
+      "category": "design",
+      "count": 76
+    },
+    {
+      "id": "fork",
+      "name": "FORK",
+      "description": "分叉版本",
+      "category": "source",
+      "count": 38
+    },
+    {
+      "id": "-",
+      "name": "🐾",
+      "description": "原列表作者个人使用标记",
+      "category": "other",
+      "count": 35
+    },
+    {
+      "id": "-",
+      "name": "💰",
+      "description": "付费应用",
+      "category": "status",
+      "count": 30
+    },
+    {
+      "id": "todo",
+      "name": "TODO",
+      "description": "有线索但未正式发布",
+      "category": "status",
+      "count": 24
+    },
+    {
+      "id": "-",
+      "name": "👻",
+      "description": "项目已废弃",
+      "category": "status",
+      "count": 18
+    },
+    {
+      "id": "mod",
+      "name": "MOD",
+      "description": "第三方修改版",
+      "category": "source",
+      "count": 18
+    },
+    {
+      "id": "port",
+      "name": "PORT",
+      "description": "移植版",
+      "category": "source",
+      "count": 11
+    },
+    {
+      "id": "-foss",
+      "name": "-FOSS",
+      "description": "",
+      "category": "other",
+      "count": 1
+    }
+  ]
+}
